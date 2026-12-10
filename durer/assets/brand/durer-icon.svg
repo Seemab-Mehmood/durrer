@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">Durer — isometric doorway emblem</title>
+  <!-- Isometric cube silhouette (Dürer projective geometry) -->
+  <g fill="none" stroke="#F4F6F9" stroke-width="2" stroke-linejoin="miter" stroke-linecap="butt">
+    <polygon points="32,4 56,18 56,46 32,60 8,46 8,18"/>
+    <polyline points="8,18 32,32 56,18"/>
+    <line x1="32" y1="32" x2="32" y2="60"/>
+  </g>
+  <!-- Acoustic baffle slats (left face) -->
+  <g stroke="#FF9F1C" stroke-width="1.75" stroke-linecap="butt">
+    <line x1="10" y1="26" x2="30" y2="37.6"/>
+    <line x1="10" y1="33" x2="30" y2="44.6"/>
+    <line x1="10" y1="40" x2="30" y2="51.6"/>
+  </g>
+  <!-- Open doorway (right face) = displacement-current aperture -->
+  <polygon points="38.72,35.92 49.28,29.76 49.28,49.92 38.72,56.08" fill="#00E5FF" fill-opacity="0.16" stroke="#00E5FF" stroke-width="2" stroke-linejoin="miter"/>
+  <polygon points="42.08,33.96 45.92,31.72 45.92,51.88 42.08,54.12" fill="#00E5FF"/>
+</svg>

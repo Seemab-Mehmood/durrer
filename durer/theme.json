@@ -1,0 +1,52 @@
+{
+  "name": "Durer Design Tokens",
+  "version": "1.0.0",
+  "entity": "Durer Systems, Inc.",
+  "color": {
+    "obsidian-rack":   { "value": "#0A0C10", "role": "Page background",                "alias": "bg" },
+    "carbon-baffle":   { "value": "#141820", "role": "Cards, panels, surfaces",        "alias": "surface" },
+    "titanium-white":  { "value": "#F4F6F9", "role": "Primary text, outlines",         "alias": "text" },
+    "slate-telemetry": { "value": "#8E98A8", "role": "Secondary text, dimension lines", "alias": "muted" },
+    "displacement-cyan": { "value": "#00E5FF", "role": "Primary accent, active / energy", "alias": "primary" },
+    "acoustic-amber":  { "value": "#FF9F1C", "role": "Telemetry highlight, acoustic",  "alias": "accent" },
+    "steel-hairline":  { "value": "#262C3A", "role": "1px architectural borders",      "alias": "line" }
+  },
+  "font": {
+    "heading": { "family": "'Space Grotesk', 'Helvetica Neue', Arial, sans-serif", "weights": [400, 500, 600, 700] },
+    "body":    { "family": "'Inter', 'Helvetica Neue', Arial, sans-serif",          "weights": [400, 500, 600] },
+    "mono":    { "family": "'JetBrains Mono', 'SFMono-Regular', Consolas, monospace", "weights": [400, 500, 700] }
+  },
+  "fontSize": {
+    "display": { "size": "clamp(2.75rem, 6.4vw, 5.25rem)", "lineHeight": "0.98", "letterSpacing": "-0.035em", "weight": 600, "family": "heading" },
+    "h1":      { "size": "clamp(2.25rem, 4.4vw, 3.5rem)",  "lineHeight": "1.04", "letterSpacing": "-0.03em",  "weight": 600, "family": "heading" },
+    "h2":      { "size": "clamp(1.75rem, 3vw, 2.5rem)",    "lineHeight": "1.1",  "letterSpacing": "-0.025em", "weight": 600, "family": "heading" },
+    "h3":      { "size": "1.5rem",                          "lineHeight": "1.2",  "letterSpacing": "-0.015em", "weight": 500, "family": "heading" },
+    "h4":      { "size": "1.125rem",                        "lineHeight": "1.3",  "letterSpacing": "0",        "weight": 500, "family": "heading" },
+    "lead":    { "size": "1.125rem",                        "lineHeight": "1.6",  "letterSpacing": "0",        "weight": 400, "family": "body" },
+    "body":    { "size": "1rem",                            "lineHeight": "1.6",  "letterSpacing": "0",        "weight": 400, "family": "body" },
+    "small":   { "size": "0.875rem",                        "lineHeight": "1.5",  "letterSpacing": "0",        "weight": 400, "family": "body" },
+    "telemetry": { "size": "0.8125rem",                     "lineHeight": "1.4",  "letterSpacing": "0.02em",   "weight": 500, "family": "mono" },
+    "eyebrow": { "size": "0.75rem",                         "lineHeight": "1.4",  "letterSpacing": "0.18em",   "weight": 500, "family": "mono", "transform": "uppercase" },
+    "wordmark": { "size": "1rem",                           "lineHeight": "1",    "letterSpacing": "0.32em",   "weight": 600, "family": "heading", "transform": "uppercase" }
+  },
+  "spacing": {
+    "unit": "4px",
+    "scale": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "6": "24px", "8": "32px", "12": "48px", "16": "64px", "24": "96px", "32": "128px" }
+  },
+  "border": {
+    "hairline": "1px solid #262C3A",
+    "active":   "1px solid #00E5FF",
+    "width": "1px"
+  },
+  "radius": { "none": "0", "sm": "2px" },
+  "layout": { "maxWidth": "1280px", "gutter": "24px", "columns": 12, "gridUnit": "8px" },
+  "motion": {
+    "fast": "120ms",
+    "base": "240ms",
+    "ease": "cubic-bezier(0.2, 0.0, 0.0, 1.0)"
+  },
+  "brand": {
+    "clearSpace": "0.5 x emblem height (X)",
+    "minSize": { "lockupPx": 120, "iconPx": 16, "lockupMm": 32, "iconMm": 5 }
+  }
+}
